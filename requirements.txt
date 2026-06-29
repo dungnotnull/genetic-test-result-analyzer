@@ -1,0 +1,15 @@
+# Genetic Test Result Analyzer (preventive health) - Python Dependencies
+
+# Core requirements (required for knowledge_updater.py)
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+
+# Optional: Enhanced API integrations
+# arxiv>=2.0.0
+# scholar>=0.2.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# black>=23.0.0
+# mypy>=1.0.0
